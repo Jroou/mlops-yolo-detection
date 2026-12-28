@@ -33,3 +33,5 @@ data/processed/
 
 # Smoke test downloaded image
 bus.jpg
+
+reports/*.docx
