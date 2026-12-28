@@ -1,0 +1,6 @@
+outs:
+- md5: 48a80aea259cce306a87b90e15796dfe.dir
+  size: 70400
+  nfiles: 3
+  hash: md5
+  path: plots
